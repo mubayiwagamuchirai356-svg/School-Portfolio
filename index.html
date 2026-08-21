@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Gamuchirai Mubayiwa - Computer Information Systems student and developer portfolio." />
+  <title>Gamuchirai Mubayiwa | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home">GM<span>.</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button>
+    <nav id="nav-links" aria-label="Primary navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Portfolio / 2026</p>
+        <h1>Gamuchirai<br><em>Mubayiwa.</em></h1>
+        <p class="typing-line">I am a <span id="typed" aria-live="polite"></span><span class="cursor">|</span></p>
+        <p class="hero-intro">Computer Information Systems student building thoughtful, practical digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore projects <span>↗</span></a>
+          <a class="button ghost" href="assets/Gamuchirai-Mubayiwa-Resume.pdf" download>Download résumé <span>↓</span></a>
+        </div>
+        <div class="social-row" aria-label="Social links">
+          <a href="https://github.com/mubayiwagamuchirai356-svg" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a href="https://linkedin.com/in/gamuchirai" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <a href="mailto:gamuchiraimubayiwa2024@gmail.com">Email <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-mark reveal" aria-label="Gamuchirai Mubayiwa initials">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="monogram">GM</div><p>BUILDING<br>WITH PURPOSE</p>
+      </div>
+      <a class="scroll-cue" href="#about">Scroll to discover <i></i></a>
+    </section>
+
+    <section id="about" class="section-shell two-column">
+      <div class="section-heading reveal"><p class="eyebrow">01 / About</p><h2>Curious mind.<br><em>Grounded work.</em></h2></div>
+      <div class="about-copy reveal">
+        <p class="lead">I am a Computer Information Systems student at Livingstone College with a focus on learning through building.</p>
+        <p>I enjoy turning ideas into approachable web experiences, collaborating with others, and growing across full-stack development, software engineering, and AI-assisted engineering.</p>
+        <div class="quick-facts"><div><strong>4.0</strong><span>GPA</span></div><div><strong>3</strong><span>Featured projects</span></div><div><strong>2029</strong><span>Expected graduation</span></div></div>
+      </div>
+    </section>
+
+    <section id="education" class="section-shell">
+      <div class="section-heading reveal"><p class="eyebrow">02 / Education</p><h2>A foundation for<br><em>what comes next.</em></h2></div>
+      <article class="education-card reveal">
+        <div class="school-initial">LC</div>
+        <div><p class="card-label">Livingstone College · Salisbury, NC</p><h3>Bachelor of Science in<br>Computer Information Systems</h3><p>Expected graduation: December 2029 · Cumulative GPA: 4.0 / 4.0</p></div>
+        <div class="coursework"><span>Calculus I</span><span>Computer Science I</span><span>Data Structures &amp; Algorithms</span><span>Web Development</span><span>Systems Analysis</span></div>
+      </article>
+    </section>
+
+    <section id="experience" class="section-shell">
+      <div class="section-heading reveal"><p class="eyebrow">03 / Experience</p><h2>Learning in<br><em>real settings.</em></h2></div>
+      <div class="timeline">
+        <article class="timeline-item reveal"><div class="time">Aug 2024 — Aug 2025</div><div><p class="card-label">Old Mutual Zimbabwe · Zimbabwe</p><h3>Web Developer Intern</h3><p>Developed responsive client portals, collaborated on RESTful API integrations and real-time data visualization, and contributed through Git-based reviews and Agile delivery.</p><ul><li>Improved dashboard data latency by 15% through API integration.</li><li>Improved page load speeds by 22% through testing and debugging.</li></ul></div></article>
+        <article class="timeline-item reveal"><div class="time">Feb 2026 — Present</div><div><p class="card-label">National Society of Black Engineers</p><h3>Membership Officer</h3><p>Supports recruitment and retention, maintains local membership records, and helps coordinate technical workshops and networking opportunities.</p><ul><li>Helped increase active student chapter participation by 25%.</li><li>Connected 40+ peers with industry networking opportunities.</li></ul></div></article>
+      </div>
+    </section>
+
+    <section id="skills" class="section-shell skills-section">
+      <div class="section-heading reveal"><p class="eyebrow">04 / Skills</p><h2>Tools for making<br><em>ideas tangible.</em></h2></div>
+      <div class="skills-grid reveal">
+        <div><p class="card-label">Languages</p><p>Python3 · C++ · C# · HTML/CSS · JavaScript · TypeScript · SQL</p></div>
+        <div><p class="card-label">Frameworks &amp; tools</p><p>ReactJS · NodeJS · Git · Azure DevOps · Pandas · PowerShell · Grafana · Kusto</p></div>
+        <div><p class="card-label">Practice</p><p>Web development · Test automation · Version control · Agile development · UX design · Distributed systems · Telemetry</p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-shell projects-section">
+      <div class="projects-top reveal"><div class="section-heading"><p class="eyebrow">05 / Featured Projects</p><h2>Built to solve,<br><em>made to learn.</em></h2></div><p>Three projects from my current portfolio. More are on the way as I continue developing my craft.</p></div>
+      <div class="project-grid">
+        <article class="project-card featured reveal"><div class="project-number">01</div><div class="project-visual talent"><span>◌</span><span>×</span><span>+</span></div><div class="project-copy"><p class="card-label">React · Node.js/Express · Axios · GitHub REST API</p><h3>Kwancho Talent<br>Graph Platform</h3><p>A decentralized developer identity platform that maps informal developer skills into public visibility profiles.</p><a href="https://github.com/mubayiwagamuchirai356-svg" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a></div></article>
+        <article class="project-card reveal"><div class="project-number">02</div><div class="project-visual community"><span>⌂</span><span>●</span><span>⌁</span></div><div class="project-copy"><p class="card-label">React · GitHub Pages</p><h3>My-Community-Board</h3><p>A modular React application that dynamically renders custom neighborhood community boards.</p><a href="https://github.com/mubayiwagamuchirai356-svg" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a></div></article>
+        <article class="project-card reveal"><div class="project-number">03</div><div class="project-visual gamer"><span>△</span><span>○</span><span>□</span></div><div class="project-copy"><p class="card-label">React · State · Hooks</p><h3>Gamer-Flashcards</h3><p>An interactive gaming trivia flashcard interface with randomized decks and response tracking for active learning.</p><a href="https://github.com/mubayiwagamuchirai356-svg" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a></div></article>
+      </div>
+      <div class="coming-soon reveal"><div><p class="eyebrow">In progress</p><h3>More projects<br><em>coming soon.</em></h3></div><p>This is a living portfolio. New experiments and projects will be added as I continue learning and creating.</p><span class="plus">+</span></div>
+    </section>
+
+    <section id="achievements" class="section-shell achievements-section">
+      <div class="section-heading reveal"><p class="eyebrow">06 / Achievements</p><h2>Progress worth<br><em>celebrating.</em></h2></div>
+      <div class="achievement-list reveal"><span>Presidential Scholarship</span><span>Opportunity Fund Scholar ’26</span><span>CodePath Scholar</span><span>Intermediate Web Development · CodePath</span><span>ICDL Certification</span></div>
+    </section>
+
+    <section id="resume" class="resume-strip section-shell reveal"><p class="eyebrow">07 / Résumé</p><h2>Want the full story?</h2><a class="button primary" href="assets/Gamuchirai-Mubayiwa-Resume.pdf" download>Download résumé <span>↓</span></a></section>
+
+    <section id="contact" class="contact section-shell">
+      <p class="eyebrow reveal">08 / Contact</p><h2 class="reveal">Let's create<br><em>something useful.</em></h2>
+      <div class="contact-links reveal"><a href="mailto:gamuchiraimubayiwa2024@gmail.com">gamuchiraimubayiwa2024@gmail.com <span>↗</span></a><a href="https://linkedin.com/in/gamuchirai" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/mubayiwagamuchirai356-svg" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Gamuchirai Mubayiwa</span><span>Designed &amp; built with intention.</span></footer>
+  <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+  <script src="script.js"></script>
+</body>
+</html>
